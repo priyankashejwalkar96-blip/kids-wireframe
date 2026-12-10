@@ -60,44 +60,87 @@
   </header>
 
   <main>
-    <!-- ================= HERO ================= -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <span class="badge">✨ Kids Art &amp; Craft Studio</span>
-          <h1>Where Little Hands Make Big, Colourful Magic!</h1>
-          <p class="hero-lead">
-            Explore curated <strong>DIY Kits</strong>, handcrafted <strong>Personalised Gifts</strong>,
-            joyful <strong>Creativity Cottage Workshops</strong>, and inspiring <strong>Art Classes</strong>
-            designed to spark imagination.
-          </p>
-          <div class="hero-actions">
-            <a href="#diy-kits" class="btn btn-primary">Explore DIY Kits</a>
-            <a href="#workshop" class="btn btn-secondary">Join a Workshop</a>
-          </div>
-          <div class="hero-stats">
-            <div class="stat">
-              <strong class="counter" data-target="500" data-suffix="+">0+</strong>
-              <span>Happy Young Artists</span>
+    <!-- ================= 3-SLIDE BANNER SLIDER ================= -->
+    <section class="banner-slider-section">
+      <div class="container">
+        <div class="banner-slider" id="heroSlider">
+          <div class="slider-track">
+            <!-- Slide 1 -->
+            <div class="slide active">
+              <img src="assets/hero-banner.jpg" alt="Creativity Cottage DIY Craft Kits" />
+              <div class="slide-overlay">
+                <span class="slide-badge badge-pink">FOR KIDS &amp; FAMILIES</span>
+                <h2 class="slide-title">CRAFT <span>DIY KITS</span></h2>
+                <p>Screen-free art boxes packed with paints, brushes &amp; step-by-step fun.</p>
+                <a href="#diy-kits" class="btn btn-secondary">Explore DIY Kits</a>
+              </div>
             </div>
-            <div class="stat">
-              <strong class="counter" data-target="30" data-suffix="+">0+</strong>
-              <span>Curated Craft Kits</span>
-            </div>
-            <div class="stat">
-              <strong class="counter" data-target="100" data-suffix="%">0%</strong>
-              <span>Kid-Safe Materials</span>
-            </div>
-          </div>
-        </div>
 
-        <div class="hero-visual">
-          <div class="logo-showcase">
-            <img src="assets/hero-banner.jpg" alt="Kids enjoying playschool art and craft activities at Creativity Cottage" />
+            <!-- Slide 2 -->
+            <div class="slide">
+              <img src="assets/class-young.jpg" alt="Creativity Cottage Weekend Workshops" />
+              <div class="slide-overlay">
+                <span class="slide-badge badge-teal">WEEKEND SPECIAL</span>
+                <h2 class="slide-title">CREATIVE <span>WORKSHOPS</span></h2>
+                <p>Hands-on canvas, mandala, pottery &amp; resin art sessions every weekend.</p>
+                <a href="#workshop" class="btn btn-secondary">Join a Workshop</a>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide">
+              <img src="assets/kit-hamper.jpg" alt="Personalised Gifts & Return Favours" />
+              <div class="slide-overlay">
+                <span class="slide-badge badge-yellow">HANDCRAFTED</span>
+                <h2 class="slide-title">BESPOKE <span>GIFTING</span></h2>
+                <p>Custom nameplates, birthday return favours &amp; curated creative hampers.</p>
+                <a href="#personalised-gifts" class="btn btn-secondary">View Gift Ideas</a>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="slider-arrow slider-prev" id="sliderPrev" aria-label="Previous slide">&lsaquo;</button>
+          <button type="button" class="slider-arrow slider-next" id="sliderNext" aria-label="Next slide">&rsaquo;</button>
+
+          <div class="slider-dots" id="sliderDots" aria-label="Slide indicators">
+            <button type="button" class="slider-dot active" data-index="0" aria-label="Slide 1"></button>
+            <button type="button" class="slider-dot" data-index="1" aria-label="Slide 2"></button>
+            <button type="button" class="slider-dot" data-index="2" aria-label="Slide 3"></button>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- ================= MARQUEE STRIP ================= -->
+    <div class="marquee-strip" aria-label="Studio Highlights">
+      <div class="marquee-track">
+        <span>🎨 500+ HAPPY YOUNG ARTISTS</span>
+        <span class="marquee-sep">✦</span>
+        <span>⭐ 4.9/5 PARENT REVIEWS</span>
+        <span class="marquee-sep">✦</span>
+        <span>🛡️ 100% KID-SAFE MATERIALS</span>
+        <span class="marquee-sep">✦</span>
+        <span>🎁 BESPOKE PERSONALISED GIFTS</span>
+        <span class="marquee-sep">✦</span>
+        <span>🖌️ WEEKEND CREATIVE WORKSHOPS</span>
+        <span class="marquee-sep">✦</span>
+        <span>📦 ALL-IN-ONE DIY CRAFT KITS</span>
+        <span class="marquee-sep">✦</span>
+        <!-- Duplicate for seamless loop -->
+        <span>🎨 500+ HAPPY YOUNG ARTISTS</span>
+        <span class="marquee-sep">✦</span>
+        <span>⭐ 4.9/5 PARENT REVIEWS</span>
+        <span class="marquee-sep">✦</span>
+        <span>🛡️ 100% KID-SAFE MATERIALS</span>
+        <span class="marquee-sep">✦</span>
+        <span>🎁 BESPOKE PERSONALISED GIFTS</span>
+        <span class="marquee-sep">✦</span>
+        <span>🖌️ WEEKEND CREATIVE WORKSHOPS</span>
+        <span class="marquee-sep">✦</span>
+        <span>📦 ALL-IN-ONE DIY CRAFT KITS</span>
+        <span class="marquee-sep">✦</span>
+      </div>
+    </div>
 
     <!-- ================= 1. DIY KITS ================= -->
     <section id="diy-kits" class="section section-alt">
@@ -393,7 +436,7 @@
 
         <div class="workshop-grid">
           <article class="ws-card ws-enquire" data-ws="Canvas Painting">
-            <div class="ws-circle"><img src="assets/kit-canvas.jpg" alt="Canvas Painting" /></div>
+            <div class="ws-circle"><img src="assets/class-young.jpg" alt="Canvas Painting" /></div>
             <h3>Canvas Painting</h3>
           </article>
 
@@ -408,12 +451,12 @@
           </article>
 
           <article class="ws-card ws-enquire" data-ws="Resin Art">
-            <div class="ws-circle"><img src="assets/kit-ceramic.jpg" alt="Resin Art" /></div>
+            <div class="ws-circle"><img src="assets/kit-hamper.jpg" alt="Resin Art" /></div>
             <h3>Resin Art</h3>
           </article>
 
           <article class="ws-card ws-enquire" data-ws="Fluid Art">
-            <div class="ws-circle"><img src="assets/hero-banner.jpg" alt="Fluid Art" /></div>
+            <div class="ws-circle"><img src="assets/class-little.jpg" alt="Fluid Art" /></div>
             <h3>Fluid Art</h3>
           </article>
 
@@ -433,7 +476,7 @@
           </article>
 
           <article class="ws-card ws-enquire" data-ws="Pottery">
-            <div class="ws-circle"><img src="assets/kit-ceramic.jpg" alt="Pottery" /></div>
+            <div class="ws-circle"><img src="assets/kit-craft.jpg" alt="Pottery" /></div>
             <h3>Pottery</h3>
           </article>
 
@@ -857,6 +900,29 @@
         { threshold: 0.3 }
       );
       counters.forEach((c) => observer.observe(c));
+    }
+
+    // 3-Slide Banner Slider
+    const slides = document.querySelectorAll('#heroSlider .slide');
+    const dots = document.querySelectorAll('#sliderDots .slider-dot');
+    const prevBtn = document.getElementById('sliderPrev');
+    const nextBtn = document.getElementById('sliderNext');
+    let currentSlide = 0;
+
+    function showSlide(index) {
+      if (!slides.length) return;
+      currentSlide = (index + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
+      dots.forEach((d, i) => d.classList.toggle('active', i === currentSlide));
+    }
+
+    prevBtn?.addEventListener('click', () => showSlide(currentSlide - 1));
+    nextBtn?.addEventListener('click', () => showSlide(currentSlide + 1));
+    dots.forEach((dot) => {
+      dot.addEventListener('click', () => showSlide(Number(dot.dataset.index || 0)));
+    });
+    if (slides.length) {
+      setInterval(() => showSlide(currentSlide + 1), 5000);
     }
   </script>
 </body>

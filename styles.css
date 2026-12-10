@@ -78,7 +78,7 @@ a {
 
 /* ================= TOP BAR ================= */
 .top-bar {
-  background: linear-gradient(90deg, #0e8f9d 0%, #1ea7e1 55%, #e95d75 100%);
+  background: linear-gradient(90deg, #0e8f9d 0%, #008cff 100%);
   color: #ffffff;
   font-size: 0.84rem;
   font-weight: 700;
@@ -279,9 +279,190 @@ a {
   transform: translateY(-2px);
 }
 
+/* ================= 3-SLIDE BANNER SLIDER ================= */
+.banner-slider-section {
+  padding: 0;
+  background: #ffffff;
+}
+
+.banner-slider-section .container {
+  max-width: 1440px;
+}
+
+.banner-slider {
+  position: relative;
+  border: 3px solid var(--ink);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 8px 8px 0 var(--ink);
+  height: 410px;
+  background: #f8f9fb;
+}
+
+.slider-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+}
+
+.slide.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slide-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2.5rem 4.5rem;
+  max-width: 620px;
+  color: #ffffff;
+}
+
+.slide-badge {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  padding: 0.35rem 0.9rem;
+  border-radius: 10px;
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  transform: rotate(-3deg);
+  margin-bottom: 0.85rem;
+}
+
+.badge-pink { background: var(--pink); color: #ffffff; }
+.badge-teal { background: var(--teal); color: #ffffff; }
+.badge-yellow { background: var(--yellow); color: var(--ink); }
+
+.slide-title {
+  font-size: clamp(2.1rem, 4.2vw, 3.3rem);
+  color: #ffffff;
+  line-height: 1.05;
+  margin-bottom: 0.65rem;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+}
+
+.slide-title span {
+  display: block;
+  color: var(--yellow);
+}
+
+.slide-overlay p {
+  font-size: 1.02rem;
+  color: rgba(255, 255, 255, 0.92);
+  margin: 0 0 1.25rem;
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  font-size: 1.5rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.slider-arrow:hover {
+  background: var(--yellow);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.slider-prev { left: 1rem; }
+.slider-next { right: 1rem; }
+
+.slider-dots {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.slider-dot {
+  width: 26px;
+  height: 6px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: background-color 0.25s ease, width 0.25s ease;
+}
+
+.slider-dot.active {
+  background: var(--yellow);
+  width: 36px;
+}
+
+/* ================= MARQUEE STRIP ================= */
+.marquee-strip {
+  background: #ff3b7f;
+  color: #ffffff;
+  overflow: hidden;
+  padding: 0.7rem 0;
+  margin: 1.5rem 0 0;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.marquee-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.75rem;
+  animation: marqueeScroll 26s linear infinite;
+}
+
+.marquee-strip:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-sep {
+  opacity: 0.8;
+}
+
+@keyframes marqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
 /* ================= HERO ================= */
 .hero {
-  padding: 4.5rem 0 4rem;
+  padding: 2.5rem 0 3.5rem;
   background: #ffffff;
 }
 
@@ -422,6 +603,7 @@ a {
 /* ================= DIY KITS GRID (PRODUCT CARD STYLE) ================= */
 #diy-kits {
   background-color: #ffffff;
+  padding-top: 2rem;
 }
 
 .diy-grid {
@@ -812,7 +994,7 @@ a {
 
 .ws-circle {
   width: 100%;
-  height: 185px;
+  height: 230px;
   overflow: hidden;
   background: #f8f9fb;
 }
@@ -829,9 +1011,9 @@ a {
 }
 
 .ws-card h3 {
-  font-size: 1rem;
+  font-size: 1.05rem;
   margin: 0;
-  padding: 0.9rem 0.75rem;
+  padding: 1.1rem 0.75rem;
   color: var(--ink);
   transition: color 0.2s ease;
 }
