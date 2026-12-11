@@ -1636,3 +1636,253 @@ a {
   color: var(--ink-muted);
   margin-bottom: 1.25rem;
 }
+
+
+/* ================= WORKSHOP CTA BANNER ================= */
+.workshop-cta-section {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 4.5rem 0;
+  background: url('assets/hero-banner.jpg') center / cover no-repeat;
+  color: #ffffff;
+}
+
+.workshop-cta-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    125deg,
+    rgba(30, 167, 225, 0.88) 0%,
+    rgba(79, 195, 247, 0.84) 55%,
+    rgba(129, 212, 250, 0.82) 100%
+  );
+  z-index: 0;
+  pointer-events: none;
+}
+
+.workshop-cta-decor {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0.16;
+}
+
+.workshop-cta-decor--1 {
+  width: 380px;
+  height: 380px;
+  background: var(--yellow);
+  top: -150px;
+  right: -100px;
+}
+
+.workshop-cta-decor--2 {
+  width: 260px;
+  height: 260px;
+  background: var(--pink);
+  bottom: -110px;
+  left: -80px;
+}
+
+.workshop-cta-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+.workshop-cta-content {
+  text-align: left;
+}
+
+.workshop-cta-badge {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+
+.workshop-cta-content h2 {
+  color: #ffffff;
+  font-size: clamp(2rem, 3.6vw, 2.75rem);
+  margin-bottom: 0.9rem;
+}
+
+.workshop-cta-content h2 span {
+  color: var(--yellow);
+}
+
+.workshop-cta-content p {
+  margin: 0 0 1.75rem;
+  max-width: 540px;
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 1.06rem;
+  line-height: 1.65;
+}
+
+.workshop-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.workshop-cta-btn {
+  background-color: var(--yellow);
+  color: var(--ink);
+  border-color: var(--yellow);
+  font-weight: 800;
+  padding: 0.85rem 1.85rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
+}
+
+.workshop-cta-btn:hover {
+  background-color: #ffe066;
+  border-color: #ffe066;
+  transform: translateY(-2px);
+}
+
+.workshop-cta-btn-alt {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.85rem 1.85rem;
+}
+
+.workshop-cta-btn-alt:hover {
+  background: #ffffff;
+  color: var(--teal);
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.workshop-cta-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Collage Visual */
+.workshop-cta-visual {
+  position: relative;
+  height: 320px;
+  max-width: 420px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.cta-photo {
+  position: absolute;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 5px solid #ffffff;
+  box-shadow: 0 16px 36px rgba(10, 45, 54, 0.28);
+  transition: transform 0.3s ease;
+}
+
+.cta-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cta-photo--main {
+  width: 230px;
+  height: 250px;
+  top: 25px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-3deg);
+  z-index: 2;
+}
+
+.cta-photo--top {
+  width: 150px;
+  height: 150px;
+  top: 0;
+  right: 0;
+  transform: rotate(7deg);
+  z-index: 1;
+}
+
+.cta-photo--bottom {
+  width: 145px;
+  height: 145px;
+  bottom: 0;
+  left: 0;
+  transform: rotate(-8deg);
+  z-index: 3;
+}
+
+.workshop-cta-visual:hover .cta-photo--main {
+  transform: translateX(-50%) rotate(0deg) scale(1.03);
+}
+
+.cta-float-badge {
+  position: absolute;
+  bottom: 14px;
+  right: 8px;
+  z-index: 4;
+  background: var(--pink);
+  color: #ffffff;
+  padding: 0.65rem 1rem;
+  border-radius: 16px;
+  border: 3px solid #ffffff;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+  text-align: center;
+  line-height: 1.15;
+  transform: rotate(4deg);
+}
+
+.cta-float-badge strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+
+.cta-float-badge span {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .workshop-cta-section {
+    padding: 3.5rem 0;
+  }
+
+  .workshop-cta-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
+  }
+
+  .workshop-cta-content {
+    text-align: center;
+  }
+
+  .workshop-cta-content p {
+    margin-inline: auto;
+  }
+
+  .workshop-cta-actions,
+  .workshop-cta-trust {
+    justify-content: center;
+  }
+
+  .workshop-cta-visual {
+    height: 280px;
+    max-width: 360px;
+  }
+}
