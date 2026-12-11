@@ -1886,3 +1886,139 @@ a {
     max-width: 360px;
   }
 }
+
+
+
+
+
+/* ================= WORKSHOP SECTION REDESIGN (PDF INSPIRED) ================= */
+.ws-occasions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2.25rem;
+}
+
+.ws-occasion-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1.35rem;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: 0 5px 14px rgba(30, 30, 36, 0.06);
+  transition: transform 0.22s ease, background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.ws-occasion-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+}
+
+.ws-occasion--pink {
+  border-color: #f8b4c0;
+  color: #b82944;
+  background: var(--pink-soft);
+}
+
+.ws-occasion--pink:hover,
+.ws-occasion--pink.active {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: #ffffff;
+  box-shadow: 0 10px 22px rgba(233, 93, 117, 0.3);
+}
+
+.ws-occasion--teal {
+  border-color: #99dce3;
+  color: #0b6b76;
+  background: #e6f7f9;
+}
+
+.ws-occasion--teal:hover,
+.ws-occasion--teal.active {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #ffffff;
+  box-shadow: 0 10px 22px rgba(14, 143, 157, 0.28);
+}
+
+.ws-occasion--yellow {
+  border-color: #f3d26b;
+  color: #7c5200;
+  background: var(--yellow-soft);
+}
+
+.ws-occasion--yellow:hover,
+.ws-occasion--yellow.active {
+  background: var(--yellow);
+  border-color: #e6b822;
+  color: var(--ink);
+  box-shadow: 0 10px 22px rgba(247, 208, 70, 0.38);
+}
+
+.ws-occasion--blue {
+  border-color: #9cdaf6;
+  color: #0d6a94;
+  background: var(--blue-soft);
+}
+
+.ws-occasion--blue:hover,
+.ws-occasion--blue.active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #ffffff;
+  box-shadow: 0 10px 22px rgba(30, 167, 225, 0.3);
+}
+
+#workshop .ws-card {
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1.5px solid #eef0f4;
+  border-radius: 18px;
+  padding: 0 0 1rem;
+  box-shadow: 0 8px 20px rgba(30, 30, 36, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  cursor: pointer;
+}
+
+#workshop .ws-card:hover {
+  transform: translate(-3px, -5px);
+  border-color: var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+#workshop .ws-circle {
+  border: none;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: none;
+}
+
+#workshop .ws-circle img {
+  transition: transform 0.35s ease;
+}
+
+#workshop .ws-card:hover .ws-circle img {
+  transform: scale(1.06);
+}
+
+#workshop .ws-card h3 {
+  margin-top: 0.9rem;
+  margin-bottom: 0;
+  padding-inline: 0.75rem;
+  transition: color 0.25s ease;
+}
+
+#workshop .ws-card:hover h3 {
+  color: var(--teal);
+}
+
+

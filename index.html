@@ -121,37 +121,37 @@
             <button type="button" class="slider-dot" data-index="2" aria-label="Slide 3"></button>
           </div>
         </div>
-      </div>
+
     </section>
 
     <!-- ================= MARQUEE STRIP ================= -->
     <div class="marquee-strip" aria-label="Studio Highlights">
       <div class="marquee-track">
-        <span>🎨 500+ HAPPY YOUNG ARTISTS</span>
-        <span class="marquee-sep">✦</span>
-        <span>⭐ 4.9/5 PARENT REVIEWS</span>
-        <span class="marquee-sep">✦</span>
-        <span>🛡️ 100% KID-SAFE MATERIALS</span>
-        <span class="marquee-sep">✦</span>
-        <span>🎁 BESPOKE PERSONALISED GIFTS</span>
-        <span class="marquee-sep">✦</span>
-        <span>🖌️ WEEKEND CREATIVE WORKSHOPS</span>
-        <span class="marquee-sep">✦</span>
-        <span>📦 ALL-IN-ONE DIY CRAFT KITS</span>
-        <span class="marquee-sep">✦</span>
+        <span>500+ HAPPY YOUNG ARTISTS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>4.9/5 PARENT REVIEWS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>100% KID-SAFE MATERIALS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>BESPOKE PERSONALISED GIFTS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>WEEKEND CREATIVE WORKSHOPS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>ALL-IN-ONE DIY CRAFT KITS</span>
+        <span class="marquee-sep">&#10022;</span>
         <!-- Duplicate for seamless loop -->
-        <span>🎨 500+ HAPPY YOUNG ARTISTS</span>
-        <span class="marquee-sep">✦</span>
-        <span>⭐ 4.9/5 PARENT REVIEWS</span>
-        <span class="marquee-sep">✦</span>
-        <span>🛡️ 100% KID-SAFE MATERIALS</span>
-        <span class="marquee-sep">✦</span>
-        <span>🎁 BESPOKE PERSONALISED GIFTS</span>
-        <span class="marquee-sep">✦</span>
-        <span>🖌️ WEEKEND CREATIVE WORKSHOPS</span>
-        <span class="marquee-sep">✦</span>
-        <span>📦 ALL-IN-ONE DIY CRAFT KITS</span>
-        <span class="marquee-sep">✦</span>
+        <span>500+ HAPPY YOUNG ARTISTS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>4.9/5 PARENT REVIEWS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>100% KID-SAFE MATERIALS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>BESPOKE PERSONALISED GIFTS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>WEEKEND CREATIVE WORKSHOPS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>ALL-IN-ONE DIY CRAFT KITS</span>
+        <span class="marquee-sep">&#10022;</span>
       </div>
     </div>
 
@@ -357,7 +357,7 @@
             </div>
           </article>
         </div>
-      </div>
+
     </section>
 
     <!-- ================= 2. PERSONALISED GIFTS ================= -->
@@ -435,7 +435,7 @@
             </div>
           </article>
         </div>
-      </div>
+
     </section>
 
     <!-- ================= 3. CREATIVITY COTTAGE WORKSHOP ================= -->
@@ -447,71 +447,80 @@
           <p>Hands-on weekend workshops, holiday camps, and private craft birthday parties full of colour and laughter.</p>
         </div>
 
+        <div class="ws-occasions" role="tablist" aria-label="Kids Workshop Categories">
+          <button type="button" class="ws-occasion-btn ws-occasion--teal active" data-filter="all">All Workshops</button>
+          <button type="button" class="ws-occasion-btn ws-occasion--pink" data-filter="birthday">Birthday Parties</button>
+          <button type="button" class="ws-occasion-btn ws-occasion--teal" data-filter="weekend">Weekend Art Camps</button>
+          <button type="button" class="ws-occasion-btn ws-occasion--yellow" data-filter="playschool">Play School Visits</button>
+          <button type="button" class="ws-occasion-btn ws-occasion--blue" data-filter="holiday">Holiday Workshops</button>
+          <button type="button" class="ws-occasion-btn ws-occasion--teal" data-filter="summer">Summer Craft Fun</button>
+        </div>
+
         <div class="workshop-grid">
-          <article class="ws-card ws-enquire" data-ws="Canvas Painting">
-            <div class="ws-circle"><img src="assets/class-young.jpg" alt="Canvas Painting" /></div>
-            <h3>Canvas Painting</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Canvas Painting" data-cat="birthday weekend holiday summer">
+              <div class="ws-circle"><img src="assets/class-young.jpg" alt="Canvas Painting" /></div>
+              <h3>Canvas Painting</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="Mandala Art">
-            <div class="ws-circle"><img src="assets/kit-canvas.jpg" alt="Mandala Art" /></div>
-            <h3>Mandala Art</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Mandala Art" data-cat="weekend holiday mommy">
+              <div class="ws-circle"><img src="assets/kit-canvas.jpg" alt="Mandala Art" /></div>
+              <h3>Mandala Art</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="Lippan Art">
-            <div class="ws-circle"><img src="assets/kit-craft.jpg" alt="Lippan Art" /></div>
-            <h3>Lippan Art</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Lippan Art" data-cat="holiday mommy summer">
+              <div class="ws-circle"><img src="assets/kit-craft.jpg" alt="Lippan Art" /></div>
+              <h3>Lippan Art</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="Resin Art">
-            <div class="ws-circle"><img src="assets/kit-hamper.jpg" alt="Resin Art" /></div>
-            <h3>Resin Art</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Resin Art" data-cat="weekend mommy">
+              <div class="ws-circle"><img src="assets/kit-hamper.jpg" alt="Resin Art" /></div>
+              <h3>Resin Art</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="Fluid Art">
-            <div class="ws-circle"><img src="assets/class-little.jpg" alt="Fluid Art" /></div>
-            <h3>Fluid Art</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Fluid Art" data-cat="birthday weekend playschool summer">
+              <div class="ws-circle"><img src="assets/class-little.jpg" alt="Fluid Art" /></div>
+              <h3>Fluid Art</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="Quilling Art">
-            <div class="ws-circle"><img src="assets/kit-hamper.jpg" alt="Quilling Art" /></div>
-            <h3>Quilling Art</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Quilling Art" data-cat="playschool holiday summer">
+              <div class="ws-circle"><img src="assets/kit-hamper.jpg" alt="Quilling Art" /></div>
+              <h3>Quilling Art</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="Origami Art">
-            <div class="ws-circle"><img src="assets/hero-banner.jpg" alt="Origami Art" /></div>
-            <h3>Origami Art</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Origami Art" data-cat="playschool holiday summer">
+              <div class="ws-circle"><img src="assets/hero-banner.jpg" alt="Origami Art" /></div>
+              <h3>Origami Art</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="Jewellery Making">
-            <div class="ws-circle"><img src="assets/kit-hamper.jpg" alt="Jewellery Making" /></div>
-            <h3>Jewellery Making</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Jewellery Making" data-cat="birthday mommy summer">
+              <div class="ws-circle"><img src="assets/kit-hamper.jpg" alt="Jewellery Making" /></div>
+              <h3>Jewellery Making</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="Pottery">
-            <div class="ws-circle"><img src="assets/kit-craft.jpg" alt="Pottery" /></div>
-            <h3>Pottery</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Pottery" data-cat="birthday weekend playschool">
+              <div class="ws-circle"><img src="assets/kit-craft.jpg" alt="Pottery" /></div>
+              <h3>Pottery</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="Terracotta Painting">
-            <div class="ws-circle"><img src="assets/kit-ceramic.jpg" alt="Terracotta Painting" /></div>
-            <h3>Terracotta Painting</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Terracotta Painting" data-cat="weekend holiday mommy">
+              <div class="ws-circle"><img src="assets/kit-ceramic.jpg" alt="Terracotta Painting" /></div>
+              <h3>Terracotta Painting</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="Tea Bag Painting">
-            <div class="ws-circle"><img src="assets/kit-canvas.jpg" alt="Tea Bag Painting" /></div>
-            <h3>Tea Bag Painting</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Tea Bag Painting" data-cat="weekend holiday">
+              <div class="ws-circle"><img src="assets/kit-canvas.jpg" alt="Tea Bag Painting" /></div>
+              <h3>Tea Bag Painting</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="String Art">
-            <div class="ws-circle"><img src="assets/kit-craft.jpg" alt="String Art" /></div>
-            <h3>String Art</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="String Art" data-cat="birthday holiday summer">
+              <div class="ws-circle"><img src="assets/kit-craft.jpg" alt="String Art" /></div>
+              <h3>String Art</h3>
+            </article>
 
-          <article class="ws-card ws-enquire" data-ws="Candle Making">
-            <div class="ws-circle"><img src="assets/kit-hamper.jpg" alt="Candle Making" /></div>
-            <h3>Candle Making</h3>
-          </article>
+            <article class="ws-card ws-enquire" data-ws="Candle Making" data-cat="birthday mommy">
+              <div class="ws-circle"><img src="assets/kit-hamper.jpg" alt="Candle Making" /></div>
+              <h3>Candle Making</h3>
+            </article>
         </div>
       </div>
     </section>
@@ -556,7 +565,7 @@
             </div>
           </div>
         </div>
-      </div>
+
     </section>
 
     <!-- ================= 4. ART CLASSES ================= -->
@@ -624,7 +633,7 @@
             </div>
           </article>
         </div>
-      </div>
+
     </section>
 
     <!-- ================= 5. ABOUT US ================= -->
@@ -674,7 +683,7 @@
             <div class="story-photo-caption">Ms. Neha Sharma • Founder, Creativity Cottage</div>
           </div>
         </div>
-      </div>
+
     </section>
   </main>
 
@@ -993,6 +1002,22 @@
     if (slides.length) {
       setInterval(() => showSlide(currentSlide + 1), 5000);
     }
+
+    // Workshop Category Tabs
+    const wsTabs = document.querySelectorAll('.ws-occasion-btn');
+    const wsCards = document.querySelectorAll('#workshop .ws-card');
+    wsTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        wsTabs.forEach((t) => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.filter || 'all';
+        wsCards.forEach((card) => {
+          const cats = (card.dataset.cat || '').split(' ');
+          const show = filter === 'all' || cats.includes(filter);
+          card.style.display = show ? '' : 'none';
+        });
+      });
+    });
   </script>
 </body>
 </html>
