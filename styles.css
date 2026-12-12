@@ -1448,6 +1448,19 @@ a {
 }
 
 @media (max-width: 640px) {
+  .ws-occasions {
+    gap: 0.5rem;
+  }
+
+  .ws-occasion-btn {
+    padding: 0.45rem 0.9rem;
+    font-size: 0.85rem;
+  }
+
+  .card-actions {
+    flex-wrap: wrap;
+  }
+
   .top-bar-right {
     display: none;
   }
@@ -2064,3 +2077,36 @@ a {
 }
 
 
+
+/* ================= SMOOTH SCROLL REVEAL & REDUCED MOTION ================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
